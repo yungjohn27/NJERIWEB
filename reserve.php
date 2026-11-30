@@ -64,7 +64,7 @@ if (!ctype_digit($guests) || (int)$guests < 1 || (int)$guests > 30) {
     $errors['guests'] = 'Guests must be a whole number from 1 to 30.';
 }
 
-$allowedMeals = ['', 'Nyama Choma', 'Ugali & Beef', 'Chicken Pilau', 'Chapati & Beans', 'Githeri', 'Mukimo', 'Other'];
+$allowedMeals = ['', 'Nyama Choma', 'Ugali & Beef', 'Chicken Pilau', 'Chapati & Beans', 'Other'];
 if (!in_array($meal, $allowedMeals, true)) {
     $errors['meal'] = 'Please choose a meal from the list.';
 }
